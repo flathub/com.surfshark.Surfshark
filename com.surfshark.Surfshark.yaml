@@ -11,13 +11,12 @@ tags:
   - proprietary
 separate-locales: false
 finish-args:
-  # To support older Flatpak releases, specify both x11 and fallback-x11. The fallback-x11 option takes precedence when both are supported.
-  # https://docs.flatpak.org/en/latest/flatpak-command-reference.html
-  # HOWEVER fails linting because of finish-args-contains-both-x11-and-fallback rule https://docs.flathub.org/docs/for-app-authors/linter
-  # thus commented out. App is not ready for default support of wayland yet.
-  # - --socket=fallback-x11
+  # Wayland when the session is Wayland; X11 only when it is not.
+  # Do not combine --socket=x11 with either of these (Flathub linter).
+  # https://docs.flathub.org/docs/for-app-authors/linter
   - --device=dri
-  - --socket=x11
+  - --socket=wayland
+  - --socket=fallback-x11
   - --share=ipc
   - --share=network
   - --system-talk-name=org.freedesktop.NetworkManager
