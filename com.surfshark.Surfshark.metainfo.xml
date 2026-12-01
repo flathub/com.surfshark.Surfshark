@@ -67,7 +67,11 @@
     </branding>
     <releases>
         <release version="3.15.2" date="2026-12-01">
-            <description></description>
+            <description>
+                <ul>
+                    <li>Snap: fixed being logged out after updating the app on some systems, such as Fedora and Debian.</li>
+                </ul>
+            </description>
         </release>
         <release version="3.14.0" date="2026-10-08">
             <description>
