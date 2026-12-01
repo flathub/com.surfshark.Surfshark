@@ -165,8 +165,8 @@ modules:
         dest-filename: surfshark.deb
         only-arches:
           - x86_64
-        url: https://ocean.surfshark.com/debian/pool/main/s/surfshark_3.14.0_amd64.deb
-        sha256: 61e20cf567da917a038f40dc6e4a3cb0006a32cac3e212a62f8cb7fe349540b6
+        url: https://ocean.surfshark.com/debian/pool/main/s/surfshark_3.15.2_amd64.deb
+        sha256: 11ac2cd2efed733dd6323836c14ecae16bafb77cf40792e3cee9b9822669eaf2
         x-checker-data:
           type: anitya
           project-id: 372017
@@ -176,8 +176,8 @@ modules:
         dest-filename: surfshark.deb
         only-arches:
           - aarch64
-        url: https://ocean.surfshark.com/debian/pool/main/s/surfshark_3.14.0_arm64.deb
-        sha256: 8f94d761277e88953d117f16b9b742a472f852af805bc544a5e28e0d5e6b19fb
+        url: https://ocean.surfshark.com/debian/pool/main/s/surfshark_3.15.2_arm64.deb
+        sha256: 30fe839c4deab3383c188ca11cf45cf6b5610954f33b8a580ef0a6b78ff0dbd1
         x-checker-data:
           type: anitya
           project-id: 372017
