@@ -66,6 +66,16 @@
         <color type="primary" scheme_preference="dark">#16191C</color>
     </branding>
     <releases>
+        <release version="3.15.2" date="2026-12-01">
+            <description>
+                <ul>
+                    <li>Dedicated IP now connects over WireGuard with kill switch on.</li>
+                    <li>The app now tells you when updates aren't available for your system.</li>
+                    <li>Updated translations.</li>
+                    <li>Other minor updates.</li>
+                </ul>
+            </description>
+        </release>
         <release version="3.14.0" date="2026-10-08">
             <description>
                 <ul>
